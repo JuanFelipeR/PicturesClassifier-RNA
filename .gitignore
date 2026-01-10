@@ -1,3 +1,19 @@
-__pycache__
+# Data / datasets
+data/
+
+# Virtual envs
+.venv/
+venv/
+
+# caches
+.cache/
+.local/
+
+# python
+__pycache__/
+*.pyc
+
+# binaries
+*.so
+*.zip
 .env
-.learn
